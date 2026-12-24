@@ -1,0 +1,76 @@
+__default__:
+    mem: "2G"
+    cpus: "1"
+    name: "{rule}-{wildcards}"
+    log: "log/snake-{rule}-{wildcards}"
+    time: "0:30:00"
+    partition: "standard"
+    gres: "gpu:0"
+
+cv_lambda:
+    mem: "5G"
+    time: "8:00:00"
+    partition: "spgpu"
+    gres: "gpu:1"
+
+train_model:
+    mem: "5G"
+    time: "3:00:00"
+    partition: "spgpu"
+    gres: "gpu:1"
+
+cca:
+    mem: "5G"
+    time: "1:00:00"
+    partition: "standard"
+    gres: "gpu:0"
+
+deepcca:
+    mem: "5G"
+    time: "2:00:00"
+    partition: "spgpu"
+    gres: "gpu:1"
+
+linear_baseline:
+    mem: "2G"
+    time: "0:10:00"
+    partition: "standard"
+    gres: "gpu:0"
+
+gfa_prep:
+    mem: "4G"
+    time: "0:30:00"
+    partition: "standard"
+    gres: "gpu:0"
+    
+gfa:
+    mem: "5G"
+    time: "1:00:00"
+    partition: "standard"
+    gres: "gpu:0"
+    
+gfa_evaluate:
+    mem: "4G"
+    time: "0:30:00"
+    partition: "standard"
+    gres: "gpu:0"
+
+train_lambda_sweep:
+    mem: "5G"
+    time: "2:00:00"
+    partition: "spgpu"
+    gres: "gpu:1"
+    
+lambda_sweep_evaluate:
+    mem: "4G"
+    time: "0:15:00"
+    partition: "standard"
+    gres: "gpu:0"
+
+summary:
+    mem: "30G"
+    time: "0:20:00"
+    partition: "standard"
+    gres: "gpu:0"
+    
+

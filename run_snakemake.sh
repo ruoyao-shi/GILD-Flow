@@ -1,0 +1,24 @@
+#!/bin/bash
+
+mkdir -p log
+mkdir -p results/data/
+
+snakemake \
+   -s Snakefile \
+   --keep-going \
+   --jobs 99 \
+   --rerun-incomplete \
+   --max-jobs-per-second 99 \
+   --latency-wait 60 \
+   --cluster-config cluster.yaml  \
+   --cluster "sbatch \
+              --output={cluster.log}_%j.out \
+              --error={cluster.log}_%j.err \
+              --account=jvmorr0 \
+              --job-name={cluster.name} \
+              --time={cluster.time}  \
+              --cpus-per-task={cluster.cpus}  \
+              --mem={cluster.mem} \
+              --partition={cluster.partition} \
+              --gres={cluster.gres}"
+

@@ -1,0 +1,12 @@
+out:
+    # Output data options:
+    output_dir: "results/"
+    data_dir: "results/data/"
+    cv_dir: "results/cv/"
+    model_dir: "results/model/"
+    res_dir: "results/res/"
+    crossfit_dir: "results/crossfit/"
+    cca_dir: "results/cca/"
+    deepcca_dir: "results/deepcca/"
+    gfa_dir: "results/gfa/"
+    linear_dir: "results/linear/"
