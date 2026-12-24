@@ -44,12 +44,12 @@ Then:
 ## Usage
 
 1. Set the output directories in `config.yaml`.
-2. Set the SLURM account, partition, and resources in `cluster.yaml`.
+2. Set the SLURM account in `run_snakemake.sh`, and the partition and resources in `cluster.yaml`.
 3. Check the planned jobs, then submit:
 
 ```bash
 snakemake -n
-./run_snakemake.sh
+bash run_snakemake.sh
 ```
 
 For a quick test, set `nrep = 1` in the `Snakefile` first.

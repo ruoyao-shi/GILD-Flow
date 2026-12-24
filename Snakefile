@@ -1,4 +1,4 @@
-# Snakemake pipeline for GLID-Flow simulation
+# Snakemake pipeline for GILD-Flow simulation
 #
 #
 # LICENSE: CC0. Do what you want with the code, but it has no guarantees.
